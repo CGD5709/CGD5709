@@ -3,21 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer+(Backend-Focused);Java+21+(Spring+Boot)+%26+Python+(FastAPI);React+%2F+TypeScript+%26+Distributed+Systems" alt="Typing SVG" />
-  </a>
+  <strong>Full-Stack Software Engineer (Backend-Focused)</strong> · Java · Python · TypeScript
 </p>
 
 <p align="center">
-  <a href="TU_URL_DE_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:josevi585@gmail.com">
-    <img src="https://img.shields.io/badge/josevi585@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" />
-  </a>
-  <a href="mailto:jossanmon01@alum.us.es">
-    <img src="https://img.shields.io/badge/University_Mail-161b22?style=flat-square&logo=maildotru&logoColor=818cf8" alt="University Email" />
-  </a>
+  <a href="[LINKEDIN](https://www.linkedin.com/in/jos%C3%A9-vicente-s%C3%A1nchez-montilla-400244384/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:josevi585@gmail.com"><img src="https://img.shields.io/badge/josevi585@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
+  <a href="mailto:jossanmon01@alum.us.es"><img src="https://img.shields.io/badge/University_Mail-161b22?style=for-the-badge&logo=maildotru&logoColor=818cf8" alt="University Email" /></a>
 </p>
 
 ---
@@ -31,15 +23,16 @@ Software Engineering student at **Universidad de Sevilla** (expected graduation:
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,ts,js,react,vite,html,css,postgres,sqlite,docker,rabbitmq,git,githubactions" alt="Core Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,ts,js,react,html,css,postgres,sqlite,docker,rabbitmq,git,githubactions" alt="Core Tech Stack" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langchain&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/ChromaDB-161b22?style=flat-square&logo=databricks&logoColor=818cf8" />
-  <img src="https://img.shields.io/badge/Hibernate_%2F_JPA-161b22?style=flat-square&logo=hibernate&logoColor=59666C" />
-  <img src="https://img.shields.io/badge/WebSockets-161b22?style=flat-square&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost_%2F_LightGBM-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+  <img src="https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langchain&logoColor=38bdf8" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/ChromaDB-161b22?style=flat-square&logo=databricks&logoColor=818cf8" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Hibernate_%2F_JPA-161b22?style=flat-square&logo=hibernate&logoColor=59666C" alt="Hibernate / JPA" />
+  <img src="https://img.shields.io/badge/WebSockets-161b22?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/XGBoost_%2F_LightGBM-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="XGBoost / LightGBM" />
 </p>
 
 ---
