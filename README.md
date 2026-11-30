@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer (Backend-Focused)</strong> · Java · Python · TypeScript
+  <strong>Full-Stack Software Engineer</strong> · Java · Python · TypeScript
 </p>
 
 <p align="center">
