@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jos%C3%A9-vicente-s%C3%A1nchez-montilla-400244384/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:josevi585@gmail.com"><img src="https://img.shields.io/badge/josevi585@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-  <a href="mailto:jossanmon1@alum.us.es"><img src="https://img.shields.io/badge/jossanmon01@alum.us.es-161b22?style=for-the-badge&logo=maildotru&logoColor=818cf8" alt="jossanmon01@alum.us.es" /></a>
+  <a href="mailto:jossanmon1@alum.us.es"><img src="https://img.shields.io/badge/jossanmon1@alum.us.es-161b22?style=for-the-badge&logo=maildotru&logoColor=818cf8" alt="jossanmon1@alum.us.es" /></a>
 </p>
 
 ---
