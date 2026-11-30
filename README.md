@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jos%C3%A9-vicente-s%C3%A1nchez-montilla-400244384/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:josevi585@gmail.com"><img src="https://img.shields.io/badge/josevi585@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-  <a href="mailto:jossanmon01@alum.us.es"><img src="https://img.shields.io/badge/University_Mail-161b22?style=for-the-badge&logo=maildotru&logoColor=818cf8" alt="University Email" /></a>
+  <a href="mailto:jossanmon1@alum.us.es"><img src="https://img.shields.io/badge/jossanmon01@alum.us.es-161b22?style=for-the-badge&logo=maildotru&logoColor=818cf8" alt="jossanmon01@alum.us.es" /></a>
 </p>
 
 ---
@@ -41,6 +41,6 @@ Software Engineering student at **Universidad de Sevilla** (expected graduation:
 
 | Project | Description | Architecture & Stack |
 | :--- | :--- | :--- |
-| **[JARVIS — Agentic Desktop Assistant](https://github.com/CGD5709/agentic-desktop-assistant)** | Distributed autonomous desktop assistant separating probabilistic reasoning from deterministic OS execution. Features RabbitMQ AMQP messaging, 4-tier semantic memory, voice orchestration, and Human-in-the-Loop (HITL) security. | `Java 21` `Spring Boot` `Python` `FastAPI` `LangGraph` `RabbitMQ` `React` `TypeScript` `ChromaDB` `Docker` |
+| **[Agentic Desktop Assistant](https://github.com/CGD5709/agentic-desktop-assistant)** | Distributed autonomous desktop assistant separating probabilistic reasoning from deterministic OS execution. Features RabbitMQ AMQP messaging, 4-tier semantic memory, voice orchestration, and Human-in-the-Loop (HITL) security. | `Java 21` `Spring Boot` `Python` `FastAPI` `LangGraph` `RabbitMQ` `React` `TypeScript` `ChromaDB` `Docker` |
 | **[Football Match Prediction AI](https://github.com/CGD5709/Prediccion-Futbol-IA)** | Research-backed ML pipeline predicting LaLiga and Premier League outcomes. Applies the principle of parsimony (Occam's Razor) across an end-to-end feature engineering and ensemble evaluation workflow. | `Python` `Scikit-Learn` `XGBoost` `LightGBM` `Pandas` `Jupyter` |
 | **Document Manager** | Full-stack application that automates hierarchical document management workflows by integrating Notion databases with Google Drive APIs. | `Full-Stack` `Notion API` `Google Drive API` |
